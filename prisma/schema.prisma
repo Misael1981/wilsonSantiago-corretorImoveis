@@ -112,11 +112,11 @@ model Property {
 
   createdAt   DateTime          @default(now())
   updatedAt   DateTime          @updatedAt
-  createdById String
+  createdById String?
   history     PropertyHistory[]
   contacts    Contact[]
   favorites   Favorite[]
-  createdBy   User              @relation(fields: [createdById], references: [id])
+  createdBy   User?   @relation(fields: [createdById], references: [id], onDelete: SetNull)
 
   @@index([type, status])
   @@index([city, neighborhood])

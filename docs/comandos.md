@@ -7,7 +7,7 @@ npx prisma migrate dev
 ```
 
 ```
-npx prisma migrate dev --name nome_da_migration
+npx prisma migrate dev --name createById_optional_in_the_properties
 ```
 
 ```
